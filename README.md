@@ -56,7 +56,8 @@ An executive summary of the organization's workforce, demographic composition, e
 
 Interactive slicers: Department, Location, and Job Level.
 
-<img width="917" height="494" alt="Page1" src="https://github.com/user-attachments/assets/8588c016-5675-489c-a936-f0b5d827b727" />
+<img width="871" height="493" alt="1" src="https://github.com/user-attachments/assets/b710fb38-e66b-4291-b948-51645462d14e" />
+
 
 
 ---
@@ -82,7 +83,8 @@ An analytical view of recorded employee departures, compensation totals, and pay
 
 Interactive slicers: Department, Location, and Job Level.
 
-<img width="956" height="495" alt="Page2" src="https://github.com/user-attachments/assets/58050f39-d364-41e1-8fa1-7bfc7d1c14e8" />
+<img width="872" height="493" alt="2" src="https://github.com/user-attachments/assets/17e27da7-63dc-45a3-97bc-f78c6340541b" />
+
 
 
 ---
@@ -109,7 +111,9 @@ A consolidated view of recruitment activity, employee performance, promotions, a
 
 Interactive slicers: Department, Location, and Year. The Year slicer applies to recruitment data.
 
-<img width="929" height="496" alt="Page3" src="https://github.com/user-attachments/assets/0f47bd35-b50b-4f29-a38d-08e3b3d40945" />
+
+<img width="869" height="494" alt="3" src="https://github.com/user-attachments/assets/9251f788-8257-4c74-942b-3dceb3c11367" />
+
 
 
 ---
