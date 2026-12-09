@@ -56,9 +56,8 @@ An executive summary of the organization's workforce, demographic composition, e
 
 Interactive slicers: Department, Location, and Job Level.
 
-![HR and Workforce Overview](Workforce_Overview.png)
+<img width="917" height="494" alt="Page1" src="https://github.com/user-attachments/assets/8588c016-5675-489c-a936-f0b5d827b727" />
 
-[View full screenshot](Workforce_Overview.png)
 
 ---
 
@@ -83,9 +82,8 @@ An analytical view of recorded employee departures, compensation totals, and pay
 
 Interactive slicers: Department, Location, and Job Level.
 
-![Attrition and Compensation Analytics](Attrition_Compensation.png)
+<img width="956" height="495" alt="Page2" src="https://github.com/user-attachments/assets/58050f39-d364-41e1-8fa1-7bfc7d1c14e8" />
 
-[View full screenshot](Attrition_Compensation.png)
 
 ---
 
@@ -111,9 +109,8 @@ A consolidated view of recruitment activity, employee performance, promotions, a
 
 Interactive slicers: Department, Location, and Year. The Year slicer applies to recruitment data.
 
-![Talent and Performance Analytics](Talent_Performance.png)
+<img width="929" height="496" alt="Page3" src="https://github.com/user-attachments/assets/0f47bd35-b50b-4f29-a38d-08e3b3d40945" />
 
-[View full screenshot](Talent_Performance.png)
 
 ---
 
@@ -182,13 +179,13 @@ DIVIDE([Completed Training], [Total Training Records], 0)
 - **Performance:** Ratings of 3 and 4 account for the largest groups of performance records.
 - **Learning and development:** The overall training completion rate is 92.01%.
 
-These observations reflect the displayed, unfiltered report metrics and should be interpreted within the limitations of the source data.
+
 
 ---
 
 ## Dashboard Design
 
-The report follows a custom **forest green and ivory** design system, with a featured KPI card, coordinated icons, consistent typography, and manual page navigation.
+
 
 | Design Element | Color |
 | :--- | :--- |
