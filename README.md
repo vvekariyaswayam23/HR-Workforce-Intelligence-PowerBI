@@ -120,7 +120,7 @@ Interactive slicers: Department, Location, and Year. The Year slicer applies to 
 
 ## Project Demonstration
 
-[Watch the dashboard walkthrough](YOUR_VIDEO_LINK_HERE)
+https://1drv.ms/v/c/add06c1d01a88aae/IQBjLeZ8q4G3S44br8Bd9vgOAVEYeo5wn7iMuC8dcUH8hYY?e=TuFFeh
 
 The walkthrough showcases the three report pages, KPI cards, interactive filters, page navigation, and analytical visuals.
 
